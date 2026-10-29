@@ -107,11 +107,11 @@
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [LMCache: Keeping the KV Cache After the Request Ends](https://medium.com/learnwithnk/lmcache-keeping-the-kv-cache-after-the-request-ends-c6b012bc4d8b) &nbsp;<sub>Oct 28, 2026</sub>
 - [AirLLM: How a 70B Model Runs on a 4 GB GPU](https://medium.com/learnwithnk/airllm-how-a-70b-model-runs-on-a-4-gb-gpu-3b5c20585353) &nbsp;<sub>Oct 27, 2026</sub>
 - [How llm-d 1.0 Stops Agent Traffic From Recomputing the Same Prompt](https://medium.com/learnwithnk/how-llm-d-1-0-stops-agent-traffic-from-recomputing-the-same-prompt-3d20fffd4834) &nbsp;<sub>Oct 25, 2026</sub>
 - [Structured Retrieval: Text-to-SQL, Tables and Mixed Answers](https://medium.com/learnwithnk/structured-retrieval-text-to-sql-tables-and-mixed-answers-b1c497cbc80d) &nbsp;<sub>Oct 12, 2026</sub>
-- [Query Understanding Beyond Rewriting: Conversation Condensing, Self-Querying Filters and Routing](https://medium.com/learnwithnk/query-understanding-beyond-rewriting-conversation-condensing-self-querying-filters-and-routing-c17ef5b53d9b) &nbsp;<sub>Oct 5, 2026</sub>
-- [The Document Lifecycle: Versions, Deletes, Orphaned Chunks and Blue/Green Re-indexing](https://medium.com/learnwithnk/the-document-lifecycle-versions-deletes-orphaned-chunks-and-blue-green-re-indexing-7f67b189a1cd) &nbsp;<sub>Oct 4, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [Query Understanding Beyond Rewriting: Conversation Condensing, Self-Querying Filters and Routing](https://medium.com/learnwithnk/query-understanding-beyond-rewriting-conversation-condensing-self-querying-filters-and-routing-c17ef5b53d9b) &nbsp;<sub>Oct 5, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 More at **[medium.com/learnwithnk](https://medium.com/learnwithnk)** · **[codewithnk.com](https://codewithnk.com/)**
 
